@@ -1,0 +1,52 @@
+If I already have access to the data, the questions only need to clarify report framing, prioritization, and presentation. Here is a practical set of questions mapped to the template.
+
+Questions Needed to Fill the Template
+
+Report Setup
+	1.	What is the report title?
+	2.	What is the report date?
+	3.	Who should be listed as the report author or owner?
+
+Executive Summary
+	4.	What is the main event, issue, or topic this report is about?
+	5.	Why does it matter to the intended audience?
+	6.	What is the current status?
+	7.	Is there any immediate action or decision needed?
+
+Objective
+	8.	What is the purpose of this report?
+
+Scope
+	9.	What time period does this report cover?
+	10.	What systems, assets, users, teams, or environments are in scope?
+	11.	Is anything specifically out of scope?
+
+Key Findings
+	12.	What are the top three to five findings that should be highlighted?
+
+Risk / Impact
+	13.	What is the overall severity or risk level?
+	14.	What business or technical impact should be emphasized?
+	15.	Were any assets, users, accounts, data, or services affected?
+
+Details
+	16.	What happened or what was observed?
+	17.	When did it occur or when was it identified?
+	18.	How was it detected?
+	19.	What evidence, indicators, or technical details should be included?
+	20.	What systems, accounts, or data were involved?
+
+Actions Taken
+	21.	What actions have already been taken?
+	22.	Were containment, remediation, notification, or monitoring steps performed?
+
+Recommendations / Next Steps
+	23.	What are the recommended next actions?
+	24.	Who owns each next step?
+	25.	Are there target dates or priorities for those actions?
+
+Current Status
+	26.	What is the final status for this report: Open, Monitoring, Contained, Mitigated, or Closed?
+
+Appendix / References
+	27.	What supporting material should be included, such as IOCs, tickets, logs, screenshots, or references?

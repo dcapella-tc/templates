@@ -7,111 +7,34 @@
   <style>
     body {
       font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #f4f6f8;
+      line-height: 1.5;
+      margin: 40px;
       color: #222;
     }
-
     .container {
-      width: 90%;
-      max-width: 1200px;
-      margin: 30px auto;
-      background: #ffffff;
-      padding: 30px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-      border-radius: 8px;
+      max-width: 900px;
+      margin: 0 auto;
     }
-
-    h1, h2, h3 {
-      margin-top: 0;
-      color: #1f3b57;
+    h1, h2 {
+      margin-bottom: 8px;
     }
-
-    h1 {
-      border-bottom: 2px solid #d9e2ec;
-      padding-bottom: 10px;
-      margin-bottom: 20px;
+    .meta {
+      margin-bottom: 24px;
     }
-
-    h2 {
-      margin-top: 35px;
-      border-bottom: 1px solid #d9e2ec;
-      padding-bottom: 8px;
+    .meta p {
+      margin: 4px 0;
     }
-
-    p, li {
-      line-height: 1.6;
-    }
-
-    .meta-grid,
-    .summary-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 16px;
-      margin-bottom: 20px;
-    }
-
-    .card {
-      background: #f8fafc;
-      border: 1px solid #dde7f0;
-      border-radius: 6px;
-      padding: 15px;
-    }
-
-    .label {
-      font-weight: bold;
-      display: block;
-      margin-bottom: 6px;
-      color: #334e68;
-    }
-
-    .value {
-      color: #111827;
-      word-break: break-word;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 15px;
-      margin-bottom: 20px;
-    }
-
-    th, td {
-      border: 1px solid #d9e2ec;
-      padding: 10px;
-      text-align: left;
-      vertical-align: top;
-    }
-
-    th {
-      background: #eef4f8;
-      color: #1f3b57;
-    }
-
-    ul {
-      margin-top: 8px;
-    }
-
     .section {
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
-
-    .subsection {
-      margin-top: 20px;
-      padding: 15px;
-      background: #fafbfd;
-      border: 1px solid #e6edf3;
+    .section-content {
+      padding: 12px;
+      border: 1px solid #ccc;
       border-radius: 6px;
+      background: #f9f9f9;
     }
-
-    .footer-note {
-      margin-top: 40px;
-      font-size: 0.9rem;
-      color: #5b6b7a;
-      border-top: 1px solid #d9e2ec;
-      padding-top: 15px;
+    ul {
+      margin: 8px 0 0 20px;
     }
   </style>
 </head>
@@ -119,413 +42,91 @@
   <div class="container">
     <h1>placeholder:report_title</h1>
 
-    <section class="section">
-      <h2>1. Report Information</h2>
-      <div class="meta-grid">
-        <div class="card">
-          <span class="label">Report Title</span>
-          <span class="value">placeholder:report_title</span>
-        </div>
-        <div class="card">
-          <span class="label">Reporting Period</span>
-          <span class="value">placeholder:reporting_period</span>
-        </div>
-        <div class="card">
-          <span class="label">Prepared By</span>
-          <span class="value">placeholder:prepared_by</span>
-        </div>
-        <div class="card">
-          <span class="label">Date Issued</span>
-          <span class="value">placeholder:date_issued</span>
-        </div>
-        <div class="card">
-          <span class="label">Audience</span>
-          <span class="value">placeholder:audience</span>
-        </div>
-        <div class="card">
-          <span class="label">Classification</span>
-          <span class="value">placeholder:classification</span>
-        </div>
-      </div>
-    </section>
+    <div class="meta">
+      <p><strong>Date:</strong> placeholder:report_date</p>
+      <p><strong>Prepared By:</strong> placeholder:prepared_by</p>
+    </div>
 
-    <section class="section">
-      <h2>2. Executive Summary</h2>
-      <div class="card">
-        <span class="label">Purpose</span>
-        <p class="value">placeholder:executive_summary_purpose</p>
+    <div class="section">
+      <h2>1. Executive Summary</h2>
+      <div class="section-content">
+        placeholder:executive_summary
       </div>
-      <div class="card">
-        <span class="label">Current Security Posture</span>
-        <p class="value">placeholder:current_security_posture</p>
-      </div>
-      <div class="summary-grid">
-        <div class="card">
-          <span class="label">Key Takeaway 1</span>
-          <span class="value">placeholder:key_takeaway_1</span>
-        </div>
-        <div class="card">
-          <span class="label">Key Takeaway 2</span>
-          <span class="value">placeholder:key_takeaway_2</span>
-        </div>
-        <div class="card">
-          <span class="label">Key Takeaway 3</span>
-          <span class="value">placeholder:key_takeaway_3</span>
-        </div>
-        <div class="card">
-          <span class="label">Overall Risk Level</span>
-          <span class="value">placeholder:overall_risk_level</span>
-        </div>
-      </div>
-    </section>
+    </div>
 
-    <section class="section">
+    <div class="section">
+      <h2>2. Objective</h2>
+      <div class="section-content">
+        placeholder:objective
+      </div>
+    </div>
+
+    <div class="section">
       <h2>3. Scope</h2>
-      <div class="card">
-        <span class="label">In Scope</span>
-        <p class="value">placeholder:in_scope</p>
+      <div class="section-content">
+        placeholder:scope
       </div>
-      <div class="card">
-        <span class="label">Out of Scope</span>
-        <p class="value">placeholder:out_of_scope</p>
-      </div>
-      <div class="card">
-        <span class="label">Business Units / Teams Covered</span>
-        <p class="value">placeholder:business_units_covered</p>
-      </div>
-    </section>
+    </div>
 
-    <section class="section">
-      <h2>4. Summary Metrics / KPI Dashboard</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Metric</th>
-            <th>Value</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>Total Assets Monitored</td><td>placeholder:total_assets_monitored</td></tr>
-          <tr><td>Total Findings / Issues</td><td>placeholder:total_findings</td></tr>
-          <tr><td>Critical Findings</td><td>placeholder:critical_findings</td></tr>
-          <tr><td>High Findings</td><td>placeholder:high_findings</td></tr>
-          <tr><td>Open Incidents</td><td>placeholder:open_incidents</td></tr>
-          <tr><td>Resolved Incidents</td><td>placeholder:resolved_incidents</td></tr>
-          <tr><td>MTTD</td><td>placeholder:mttd</td></tr>
-          <tr><td>MTTR</td><td>placeholder:mttr</td></tr>
-          <tr><td>Patch Compliance Rate</td><td>placeholder:patch_compliance_rate</td></tr>
-          <tr><td>MFA Coverage</td><td>placeholder:mfa_coverage</td></tr>
-          <tr><td>Endpoint Protection Coverage</td><td>placeholder:endpoint_protection_coverage</td></tr>
-          <tr><td>Overdue Remediation Items</td><td>placeholder:overdue_remediation_items</td></tr>
-          <tr><td>Exceptions / Risk Acceptances</td><td>placeholder:risk_acceptances</td></tr>
-          <tr><td>Trend Compared to Previous Period</td><td>placeholder:metric_trend</td></tr>
-        </tbody>
-      </table>
-    </section>
+    <div class="section">
+      <h2>4. Key Findings</h2>
+      <div class="section-content">
+        <ul>
+          <li>placeholder:key_finding_1</li>
+          <li>placeholder:key_finding_2</li>
+          <li>placeholder:key_finding_3</li>
+        </ul>
+      </div>
+    </div>
 
-    <section class="section">
-      <h2>5. Current Risk Overview</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Risk Area</th>
-            <th>Description</th>
-            <th>Impact</th>
-            <th>Likelihood</th>
-            <th>Risk Rating</th>
-            <th>Owner</th>
-            <th>Status</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>placeholder:risk_area_1</td>
-            <td>placeholder:risk_description_1</td>
-            <td>placeholder:risk_impact_1</td>
-            <td>placeholder:risk_likelihood_1</td>
-            <td>placeholder:risk_rating_1</td>
-            <td>placeholder:risk_owner_1</td>
-            <td>placeholder:risk_status_1</td>
-          </tr>
-          <tr>
-            <td>placeholder:risk_area_2</td>
-            <td>placeholder:risk_description_2</td>
-            <td>placeholder:risk_impact_2</td>
-            <td>placeholder:risk_likelihood_2</td>
-            <td>placeholder:risk_rating_2</td>
-            <td>placeholder:risk_owner_2</td>
-            <td>placeholder:risk_status_2</td>
-          </tr>
-          <tr>
-            <td>placeholder:risk_area_3</td>
-            <td>placeholder:risk_description_3</td>
-            <td>placeholder:risk_impact_3</td>
-            <td>placeholder:risk_likelihood_3</td>
-            <td>placeholder:risk_rating_3</td>
-            <td>placeholder:risk_owner_3</td>
-            <td>placeholder:risk_status_3</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
+    <div class="section">
+      <h2>5. Risk / Impact</h2>
+      <div class="section-content">
+        placeholder:risk_impact
+      </div>
+    </div>
 
-    <section class="section">
-      <h2>6. Key Findings</h2>
+    <div class="section">
+      <h2>6. Details</h2>
+      <div class="section-content">
+        placeholder:details
+      </div>
+    </div>
 
-      <div class="subsection">
-        <h3>Finding 1</h3>
-        <p><strong>Title:</strong> placeholder:finding_1_title</p>
-        <p><strong>Description:</strong> placeholder:finding_1_description</p>
-        <p><strong>Affected Systems / Assets:</strong> placeholder:finding_1_affected_assets</p>
-        <p><strong>Business Impact:</strong> placeholder:finding_1_business_impact</p>
-        <p><strong>Severity:</strong> placeholder:finding_1_severity</p>
-        <p><strong>Status:</strong> placeholder:finding_1_status</p>
-        <p><strong>Owner:</strong> placeholder:finding_1_owner</p>
-        <p><strong>Recommended Action:</strong> placeholder:finding_1_recommended_action</p>
-        <p><strong>Target Due Date:</strong> placeholder:finding_1_target_due_date</p>
+    <div class="section">
+      <h2>7. Actions Taken</h2>
+      <div class="section-content">
+        <ul>
+          <li>placeholder:action_taken_1</li>
+          <li>placeholder:action_taken_2</li>
+          <li>placeholder:action_taken_3</li>
+        </ul>
       </div>
+    </div>
 
-      <div class="subsection">
-        <h3>Finding 2</h3>
-        <p><strong>Title:</strong> placeholder:finding_2_title</p>
-        <p><strong>Description:</strong> placeholder:finding_2_description</p>
-        <p><strong>Affected Systems / Assets:</strong> placeholder:finding_2_affected_assets</p>
-        <p><strong>Business Impact:</strong> placeholder:finding_2_business_impact</p>
-        <p><strong>Severity:</strong> placeholder:finding_2_severity</p>
-        <p><strong>Status:</strong> placeholder:finding_2_status</p>
-        <p><strong>Owner:</strong> placeholder:finding_2_owner</p>
-        <p><strong>Recommended Action:</strong> placeholder:finding_2_recommended_action</p>
-        <p><strong>Target Due Date:</strong> placeholder:finding_2_target_due_date</p>
+    <div class="section">
+      <h2>8. Recommendations / Next Steps</h2>
+      <div class="section-content">
+        <ul>
+          <li>placeholder:recommendation_1</li>
+          <li>placeholder:recommendation_2</li>
+          <li>placeholder:recommendation_3</li>
+        </ul>
       </div>
-    </section>
+    </div>
 
-    <section class="section">
-      <h2>7. Threat / Incident Summary</h2>
-      <div class="card">
-        <span class="label">Notable Events This Period</span>
-        <p class="value">placeholder:notable_events_this_period</p>
+    <div class="section">
+      <h2>9. Current Status</h2>
+      <div class="section-content">
+        placeholder:current_status
       </div>
+    </div>
 
-      <table>
-        <thead>
-          <tr>
-            <th>Incident ID</th>
-            <th>Type</th>
-            <th>Severity</th>
-            <th>Date Detected</th>
-            <th>Status</th>
-            <th>Owner</th>
-            <th>Business Impact</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>placeholder:incident_id_1</td>
-            <td>placeholder:incident_type_1</td>
-            <td>placeholder:incident_severity_1</td>
-            <td>placeholder:incident_date_detected_1</td>
-            <td>placeholder:incident_status_1</td>
-            <td>placeholder:incident_owner_1</td>
-            <td>placeholder:incident_business_impact_1</td>
-          </tr>
-          <tr>
-            <td>placeholder:incident_id_2</td>
-            <td>placeholder:incident_type_2</td>
-            <td>placeholder:incident_severity_2</td>
-            <td>placeholder:incident_date_detected_2</td>
-            <td>placeholder:incident_status_2</td>
-            <td>placeholder:incident_owner_2</td>
-            <td>placeholder:incident_business_impact_2</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <div class="card">
-        <span class="label">Common Incident Categories</span>
-        <p class="value">placeholder:common_incident_categories</p>
+    <div class="section">
+      <h2>10. Appendix / References</h2>
+      <div class="section-content">
+        placeholder:appendix_references
       </div>
-    </section>
-
-    <section class="section">
-      <h2>8. Vulnerability / Exposure Summary</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Category</th>
-            <th>Value</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>Total Vulnerabilities Identified</td><td>placeholder:total_vulnerabilities_identified</td></tr>
-          <tr><td>Critical</td><td>placeholder:vulnerability_critical_count</td></tr>
-          <tr><td>High</td><td>placeholder:vulnerability_high_count</td></tr>
-          <tr><td>Medium</td><td>placeholder:vulnerability_medium_count</td></tr>
-          <tr><td>Low</td><td>placeholder:vulnerability_low_count</td></tr>
-        </tbody>
-      </table>
-
-      <div class="card">
-        <span class="label">Top Exposure Themes</span>
-        <p class="value">placeholder:top_exposure_themes</p>
-      </div>
-
-      <table>
-        <thead>
-          <tr>
-            <th>Aging Bucket</th>
-            <th>Count</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>0–7 days</td><td>placeholder:aging_0_7_days</td></tr>
-          <tr><td>8–30 days</td><td>placeholder:aging_8_30_days</td></tr>
-          <tr><td>31–60 days</td><td>placeholder:aging_31_60_days</td></tr>
-          <tr><td>61–90 days</td><td>placeholder:aging_61_90_days</td></tr>
-          <tr><td>90+ days</td><td>placeholder:aging_90_plus_days</td></tr>
-        </tbody>
-      </table>
-
-      <div class="card">
-        <span class="label">Top Priority Remediation Items</span>
-        <p class="value">placeholder:top_priority_remediation_items</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2>9. Control Effectiveness</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Control Area</th>
-            <th>Status</th>
-            <th>Notes</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>MFA</td><td>placeholder:control_mfa_status</td><td>placeholder:control_mfa_notes</td></tr>
-          <tr><td>EDR / AV</td><td>placeholder:control_edr_status</td><td>placeholder:control_edr_notes</td></tr>
-          <tr><td>Logging / Monitoring</td><td>placeholder:control_logging_status</td><td>placeholder:control_logging_notes</td></tr>
-          <tr><td>Vulnerability Scanning</td><td>placeholder:control_vuln_scanning_status</td><td>placeholder:control_vuln_scanning_notes</td></tr>
-          <tr><td>Backups</td><td>placeholder:control_backups_status</td><td>placeholder:control_backups_notes</td></tr>
-          <tr><td>Email Security</td><td>placeholder:control_email_security_status</td><td>placeholder:control_email_security_notes</td></tr>
-          <tr><td>Privileged Access Management</td><td>placeholder:control_pam_status</td><td>placeholder:control_pam_notes</td></tr>
-          <tr><td>Security Awareness Training</td><td>placeholder:control_awareness_status</td><td>placeholder:control_awareness_notes</td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section class="section">
-      <h2>10. Compliance / Policy Status</h2>
-      <div class="card">
-        <span class="label">Framework / Policy Alignment</span>
-        <p class="value">placeholder:framework_policy_alignment</p>
-      </div>
-      <div class="card">
-        <span class="label">Open Gaps / Exceptions</span>
-        <p class="value">placeholder:open_gaps_exceptions</p>
-      </div>
-      <div class="card">
-        <span class="label">Accepted Risks / Approved Exceptions</span>
-        <p class="value">placeholder:accepted_risks_approved_exceptions</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2>11. Actions Taken This Period</h2>
-      <div class="card">
-        <p class="value">placeholder:actions_taken_this_period</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2>12. Recommended Next Steps</h2>
-      <div class="subsection">
-        <h3>Immediate</h3>
-        <p class="value">placeholder:recommended_next_steps_immediate</p>
-      </div>
-      <div class="subsection">
-        <h3>Short-Term</h3>
-        <p class="value">placeholder:recommended_next_steps_short_term</p>
-      </div>
-      <div class="subsection">
-        <h3>Long-Term</h3>
-        <p class="value">placeholder:recommended_next_steps_long_term</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2>13. Ownership and Remediation Tracking</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Action Item</th>
-            <th>Owner</th>
-            <th>Priority</th>
-            <th>Due Date</th>
-            <th>Status</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>placeholder:action_item_1</td>
-            <td>placeholder:action_owner_1</td>
-            <td>placeholder:action_priority_1</td>
-            <td>placeholder:action_due_date_1</td>
-            <td>placeholder:action_status_1</td>
-          </tr>
-          <tr>
-            <td>placeholder:action_item_2</td>
-            <td>placeholder:action_owner_2</td>
-            <td>placeholder:action_priority_2</td>
-            <td>placeholder:action_due_date_2</td>
-            <td>placeholder:action_status_2</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section class="section">
-      <h2>14. Trends and Observations</h2>
-      <div class="card">
-        <span class="label">Positive Trends</span>
-        <p class="value">placeholder:positive_trends</p>
-      </div>
-      <div class="card">
-        <span class="label">Negative Trends</span>
-        <p class="value">placeholder:negative_trends</p>
-      </div>
-      <div class="card">
-        <span class="label">Emerging Concerns</span>
-        <p class="value">placeholder:emerging_concerns</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2>15. Appendix</h2>
-      <div class="card">
-        <span class="label">Asset Inventory Summary</span>
-        <p class="value">placeholder:appendix_asset_inventory_summary</p>
-      </div>
-      <div class="card">
-        <span class="label">Detailed Findings List</span>
-        <p class="value">placeholder:appendix_detailed_findings_list</p>
-      </div>
-      <div class="card">
-        <span class="label">Methodology</span>
-        <p class="value">placeholder:appendix_methodology</p>
-      </div>
-      <div class="card">
-        <span class="label">Data Sources</span>
-        <p class="value">placeholder:appendix_data_sources</p>
-      </div>
-      <div class="card">
-        <span class="label">Severity Criteria</span>
-        <p class="value">placeholder:appendix_severity_criteria</p>
-      </div>
-    </section>
-
-    <div class="footer-note">
-      placeholder:footer_note
     </div>
   </div>
 </body>

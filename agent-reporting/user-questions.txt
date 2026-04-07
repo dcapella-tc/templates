@@ -1,0 +1,30 @@
+	1.	What kind of report do you want?
+Example: incident report, threat summary, vulnerability report, risk update, executive briefing.
+	2.	Who is the audience?
+Example: executives, SOC analysts, IT operations, compliance, customer, leadership.
+	3.	What is the main purpose of the report?
+Example: inform, investigate, escalate, track remediation, document for audit.
+	4.	What should the report focus on most?
+Example: business impact, technical details, timeline, recommendations, affected assets.
+	5.	What is the reporting scope?
+Example: specific incident, business unit, environment, customer, system, or date range if not obvious from the data.
+	6.	How concise or detailed should it be?
+Example: one-page summary, standard report, technical deep dive.
+	7.	Are there any findings or systems that should be excluded?
+Example: suppress low-severity items, omit internal hostnames, exclude test systems.
+	8.	How should severity or priority be presented?
+Example: Critical/High/Medium/Low, numeric score, business priority.
+	9.	Who should be listed as the report owner or author?
+Example: analyst name, team name, AI-generated, security operations.
+	10.	What recommendations style do you want?
+Example: only immediate next steps, strategic improvements, both.
+	11.	Should the report assign owners and due dates?
+If yes, who are the owners or what format should be used?
+	12.	Are there any formatting or compliance requirements?
+Example: executive-friendly wording, customer-safe language, no sensitive details, specific template style.
+	13.	Is there any business context the AI would not know?
+Example: known outage, planned maintenance, accepted risk, leadership concern, ongoing legal review.
+	14.	What final status should be used if the data is ambiguous?
+Example: Open, Monitoring, Contained, Mitigated, Closed.
+	15.	Should any references or appendices be included?
+Example: tickets, screenshots, IOCs, logs, case numbers, external references.
